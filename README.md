@@ -1,1 +1,1 @@
-# opscotch-memory-5-starter
+# hopscotch-memory-5-starter
